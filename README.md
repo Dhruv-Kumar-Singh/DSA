@@ -1,4 +1,4 @@
-# 🚀 Data Structures & Algorithms
+#  Data Structures & Algorithms
 
 A collection of my Data Structures and Algorithms (DSA) practice problems, solutions, and learnings. This repository documents my journey of strengthening problem-solving skills, understanding core computer science concepts, and building consistency through regular practice.
 
@@ -54,7 +54,7 @@ DSA/
 - Python
 - More languages may be added as I progress.
 
-## 📈 My Approach
+## My Approach
 
 For each problem, I aim to:
 
@@ -65,7 +65,7 @@ For each problem, I aim to:
 5. Explore optimized approaches wherever possible.
 6. Document important observations and edge cases.
 
-## 📅 Consistency Matters
+## Consistency Matters
 
 This repository is a continuous work in progress. I aim to upload solutions regularly, learn from mistakes, revisit challenging problems, and track my improvement over time.
 
